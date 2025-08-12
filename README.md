@@ -12,4 +12,4 @@ This is a simple HTML & CSS website hosted using **GitHub Pages**.
 7. Access your live website from the given URL.
 
 ## Live Website
-[Click Here to View](https://yourusername.github.io/your-repo-name)
+[Click Here to View](https://jaspreet237.github.io/my-static-website)
